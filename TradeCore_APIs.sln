@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradeCore_APIs", "TradeCore_APIs.csproj", "{A2F5F3B2-E1D6-4B7C-96CB-6A73E0502CB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradeCore_APIs.Tests", "..\TradeCore_APIs.Tests\TradeCore_APIs.Tests.csproj", "{D86EB5D5-CE8F-492F-A2A6-75C1493EFE97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2F5F3B2-E1D6-4B7C-96CB-6A73E0502CB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2F5F3B2-E1D6-4B7C-96CB-6A73E0502CB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2F5F3B2-E1D6-4B7C-96CB-6A73E0502CB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2F5F3B2-E1D6-4B7C-96CB-6A73E0502CB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D86EB5D5-CE8F-492F-A2A6-75C1493EFE97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D86EB5D5-CE8F-492F-A2A6-75C1493EFE97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D86EB5D5-CE8F-492F-A2A6-75C1493EFE97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D86EB5D5-CE8F-492F-A2A6-75C1493EFE97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

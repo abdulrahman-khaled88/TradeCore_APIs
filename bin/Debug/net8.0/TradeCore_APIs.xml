@@ -1,0 +1,206 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TradeCore_APIs</name>
+    </assembly>
+    <members>
+        <member name="M:TradeCore_APIs.Controllers.AssetsController.GetAll">
+            <summary>
+            Get all assets.
+            </summary>
+            <returns>List of all assets</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AssetsController.GetById(System.Int32)">
+            <summary>
+            Get an asset by ID.
+            </summary>
+            <param name="id">Asset ID</param>
+            <returns>Asset details</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AssetsController.Create(TradeCore_APIs.DTOs.Assets.AssetCreateDto)">
+            <summary>
+            Create a new asset (Admin only).
+            </summary>
+            <param name="dto">Asset data</param>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AssetsController.Update(System.Int32,TradeCore_APIs.DTOs.Assets.AssetCreateDto)">
+            <summary>
+            Update an existing asset (Admin only).
+            </summary>
+            <param name="id">Asset ID</param>
+            <param name="dto">Updated asset data</param>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AssetsController.Delete(System.Int32)">
+            <summary>
+            Delete an asset (Admin only).
+            </summary>
+            <param name="id">Asset ID</param>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AuthController.Login(TradeCore_APIs.DTOs.Auth.LoginDto)">
+            <summary>
+            Logs in a user and returns a JWT token.
+            </summary>
+            <param name="dto">Login credentials (username/email and password).</param>
+            <returns>JWT token if login is successful; Unauthorized otherwise.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.AuthController.Register(TradeCore_APIs.DTOs.Auth.RegisterDto)">
+            <summary>
+            Registers a new user.
+            </summary>
+            <param name="dto">User registration data.</param>
+            <returns>Success message if registration succeeds; BadRequest if username/email exists.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.OrdersController.GetAllOrders">
+            <summary>
+            Retrieves all orders.
+            </summary>
+            <returns>List of all orders.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.OrdersController.GetMyOrders">
+            <summary>
+            Retrieves the authenticated user's own orders.
+            </summary>
+            <returns>List of user's orders.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.OrdersController.GetOrder(System.Int32)">
+            <summary>
+            Retrieves a specific order by ID.
+            </summary>
+            <param name="id">The ID of the order to retrieve.</param>
+            <returns>The order details, or 404 if not found.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.OrdersController.CreateOrder(TradeCore_APIs.DTOs.Orders.CreateOredrDto)">
+            <summary>
+            Creates a new order and automatically generates a trade.
+            </summary>
+            <param name="dto">Order creation data.</param>
+            <returns>The created order details or validation errors.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.OrdersController.DeleteOrder(System.Int32)">
+            <summary>
+            Deletes an order by ID.
+            </summary>
+            <param name="id">The ID of the order to delete.</param>
+            <returns>No content if successful; 404 if not found.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TradesController.GetMyTrades">
+            <summary>
+            Gets all trades for the currently authenticated user.
+            </summary>
+            <returns>List of trades belonging to the logged-in user.</returns>
+            <response code="200">Returns the list of trades.</response>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TradesController.GetTradeById(System.Int32)">
+            <summary>
+            Gets details of a specific trade by its ID.
+            </summary>
+            <param name="id">The trade ID.</param>
+            <returns>Trade details if found.</returns>
+            <response code="200">Returns the trade details.</response>
+            <response code="404">If the trade is not found.</response>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TradesController.GetAllTrades">
+            <summary>
+            Get all executed trades (Admin only).
+            </summary>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TransactionsController.GetUserTransactions">
+            <summary>
+            Gets all transactions for the authenticated user.
+            </summary>
+            <returns>List of transactions.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TransactionsController.GetTransactionById(System.Int32)">
+            <summary>
+            Gets a specific transaction by its ID.
+            </summary>
+            <param name="id">Transaction ID.</param>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TransactionsController.GetAllTransactions">
+            <summary>
+            Gets all transactions (Admin only).
+            </summary>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.TransactionsController.CreateTransaction(TradeCore_APIs.DTOs.Transactions.TransactionCreateDto)">
+            <summary>
+            Creates a new transaction.
+            </summary>
+            <param name="dto">Transaction creation request.</param>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.UsersController.GetCurrentUser">
+            <summary>
+            Gets the currently authenticated user's info.
+            </summary>
+            <returns>User data; Unauthorized if user is not authenticated.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.UsersController.GetAll">
+            <summary>
+            Gets all users. Admin only.
+            </summary>
+            <returns>List of all users.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.UsersController.GetUser(System.Int32)">
+            <summary>
+            Gets a user by ID.
+            </summary>
+            <param name="id">User ID.</param>
+            <returns>User data; NotFound if the user does not exist.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.UsersController.DeleteUser(System.Int32)">
+            <summary>
+            Deletes a user by ID.
+            </summary>
+            <param name="id">User ID.</param>
+            <returns>Success message; NotFound if user does not exist.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.UsersController.UpdateUser(System.Int32,TradeCore_APIs.DTOs.Users.UpdateUserDto)">
+            <summary>
+            Updates a user. Admin only.
+            </summary>
+            <param name="id">User ID.</param>
+            <param name="dto">Updated user data.</param>
+            <returns>Success message; NotFound if user does not exist.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.GetMyWallet">
+            <summary>
+            Gets the currently authenticated user's wallet.
+            </summary>
+            <returns>User's wallet; NotFound if no wallet exists.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.GetWalletById(System.Int32)">
+            <summary>
+            Gets a wallet by ID.
+            </summary>
+            <param name="id">Wallet ID.</param>
+            <returns>Wallet data; NotFound if wallet does not exist.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.GetAllWallets">
+            <summary>
+            Gets all wallets. Admin only.
+            </summary>
+            <returns>List of all wallets.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.CreateWallet(TradeCore_APIs.DTOs.Wallets.WalletCreateUpdateDto)">
+            <summary>
+            Creates a new wallet. Admin only.
+            </summary>
+            <param name="dto">Wallet creation data.</param>
+            <returns>Success message; BadRequest if creation fails.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.UpdateWallet(System.Int32,TradeCore_APIs.DTOs.Wallets.WalletCreateUpdateDto)">
+            <summary>
+            Updates a wallet by ID.
+            </summary>
+            <param name="id">Wallet ID.</param>
+            <param name="dto">Wallet update data.</param>
+            <returns>Success message; NotFound if wallet does not exist.</returns>
+        </member>
+        <member name="M:TradeCore_APIs.Controllers.WalletsController.DeleteWallet(System.Int32)">
+            <summary>
+            Deletes a wallet by ID. Admin only.
+            </summary>
+            <param name="id">Wallet ID.</param>
+            <returns>Success message; NotFound if wallet does not exist.</returns>
+        </member>
+    </members>
+</doc>
